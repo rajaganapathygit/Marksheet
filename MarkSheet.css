@@ -1,0 +1,115 @@
+#outer-border{
+   height: 250vh; 
+   width: 11in; 
+   
+}
+#first-row{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    padding-bottom: 0px;
+}
+
+#header h1, #header h2, #header h4, #header p{
+    text-align: center;
+    color: darkslategrey;
+    margin-top: 0px;
+    margin-bottom: 0px;
+   
+}
+
+.second-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    margin-top: 0px;
+}
+
+.second-row h4{
+    margin-top: 0px;
+    color:darkslategrey ;
+    
+}
+
+#middle-line{
+    padding-left: 20px;
+}
+
+table, th, td{
+    border: 2px solid black;
+    margin: 0 20px;
+    border-collapse: collapse;
+    padding: 10px;
+    font-size: small;
+}
+th{
+    padding: 10px;
+}
+table{
+    width: 95%;
+    margin-bottom: 20px;
+}
+th{
+    text-align: left;
+}
+#content-heading th{
+    text-align: center;
+}
+
+.content td{
+    text-align: center;
+    border-top: none;
+    border-collapse: collapse;
+    border-bottom: none;
+    font-style: bold;
+    font-size: small;
+    
+}
+
+.content .sub-name{
+    text-align: left;
+    font-style: bold;
+}
+
+.bottom-table{
+    width: 100%;
+}
+
+.bottom-table td{
+    text-align: center;
+}
+
+.bottom-table .heading{
+    text-align: left;
+}
+
+.sub{
+    height: 1000px;
+}
+
+.bottom-heading{
+    display: flex;
+    justify-content: space-between;
+}
+#fullform{
+    padding: 0 20px;
+    border: 0;
+    margin: 0;
+}
+
+.bottom-most{
+    text-align: left;
+    display: flex;
+}
+.Sign p{
+    margin: 0;
+}
+
+.bottom-table2 td, .bottom-table2{
+    text-align: left;
+    border: 0;
+    margin: 0;
+    font-size: small;
+    padding: 0;
+}
